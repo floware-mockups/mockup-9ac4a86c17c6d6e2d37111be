@@ -1,0 +1,176 @@
+{
+  "title": "Inventario degli arredi scolastici",
+  "description": "Catalogo di arredi per aula, con quantità e stato di conservazione.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "arredi",
+      "title": "Arredi",
+      "description": "Consulta gli arredi inventariati e le loro condizioni.",
+      "metrics": [
+        {
+          "label": "Articoli censiti",
+          "value": "18"
+        },
+        {
+          "label": "Buono stato",
+          "value": "11"
+        },
+        {
+          "label": "Da verificare",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Categoria",
+        "Aula",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Sedute",
+          "Aula Lumo",
+          "Sedia impilabile",
+          "24",
+          "Buono"
+        ],
+        [
+          "Tavoli",
+          "Aula Vela",
+          "Banco doppio",
+          "12",
+          "Buono"
+        ],
+        [
+          "Contenitori",
+          "Aula Nubi",
+          "Armadio basso",
+          "2",
+          "Da verificare"
+        ],
+        [
+          "Sedute",
+          "Aula Brina",
+          "Sedia impilabile",
+          "20",
+          "Usurato"
+        ],
+        [
+          "Tavoli",
+          "Aula Lumo",
+          "Tavolo docente",
+          "1",
+          "Buono"
+        ],
+        [
+          "Contenitori",
+          "Aula Vela",
+          "Scaffale modulare",
+          "3",
+          "Buono"
+        ],
+        [
+          "Sedute",
+          "Aula Nubi",
+          "Sgabello",
+          "6",
+          "Da verificare"
+        ],
+        [
+          "Tavoli",
+          "Aula Brina",
+          "Banco doppio",
+          "10",
+          "Buono"
+        ]
+      ],
+      "form": [
+        "Categoria",
+        "Aula",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    },
+    {
+      "id": "dotazioni-speciali",
+      "title": "Dotazioni speciali",
+      "description": "Consulta le dotazioni condivise tra le aule.",
+      "metrics": [
+        {
+          "label": "Dotazioni censite",
+          "value": "8"
+        },
+        {
+          "label": "Buono stato",
+          "value": "5"
+        },
+        {
+          "label": "Da verificare",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Categoria",
+        "Aula",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione"
+      ],
+      "rows": [
+        [
+          "Supporti",
+          "Aula Lumo",
+          "Lavagna mobile",
+          "1",
+          "Buono"
+        ],
+        [
+          "Contenitori",
+          "Aula Vela",
+          "Carrello materiali",
+          "2",
+          "Da verificare"
+        ],
+        [
+          "Supporti",
+          "Aula Nubi",
+          "Pannello espositivo",
+          "3",
+          "Buono"
+        ],
+        [
+          "Sedute",
+          "Aula Brina",
+          "Sedia regolabile",
+          "2",
+          "Usurato"
+        ],
+        [
+          "Contenitori",
+          "Aula Lumo",
+          "Cassettiera mobile",
+          "1",
+          "Buono"
+        ],
+        [
+          "Supporti",
+          "Aula Vela",
+          "Leggio",
+          "1",
+          "Da verificare"
+        ]
+      ],
+      "form": [
+        "Categoria",
+        "Aula",
+        "Arredo",
+        "Quantità",
+        "Stato di conservazione"
+      ]
+    }
+  ],
+  "layout": "schede"
+}
